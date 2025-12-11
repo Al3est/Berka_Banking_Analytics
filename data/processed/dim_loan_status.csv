@@ -1,0 +1,5 @@
+status_code,status_description,is_active,is_default
+A,"Contract finished, no problems",0,0
+B,"Contract finished, loan not paid",0,1
+C,"Contract running, OK so far",1,0
+D,"Contract running, client in debt",1,1
